@@ -1,0 +1,36 @@
+TV_0001|Ly thuyet do thi|TS. Nguyen Viet Hung|DHSP|55000|2020|100|02/09/2000 
+TV_0002|Toan roi rac|TS. Pham Nhat Qi|DHSP|25000|2020|100|02/09/2000 
+TV_0003|Khoa hoc may tinh|TS. Le Hoai Nam|DHQG|65000|2021|250|10/03/2021 
+TV_0004|Lap trinh Python|TS. Nguyen Van An|DHSP|72000|2022|180|14/05/2022 
+TV_0005|Tri tue nhan tao|TS. Pham Minh Chau|DHKHTN|85000|2023|220|01/08/2023 
+TV_0006|He thong thong tin|TS. Tran Thi Hong|DHQG|90000|2022|150|19/04/2022 
+TV_0007|Phan tich du lieu|TS. Nguyen Thi Lan|DHKHTN|78000|2021|175|22/11/2021 
+TV_0008|May hoc co ban|TS. Do Quang Binh|DHSP|95000|2023|200|17/03/2023 
+TV_0009|Toan ung dung|TS. Phan Quoc Tuan|DHQG|62000|2021|140|04/06/2021 
+TV_0010|Mang may tinh|TS. Nguyen Quoc Bao|DHQG|70000|2020|160|18/09/2020 
+TV_0011|Nhap mon C++|TS. Tran Van Cuong|DHSP|75000|2022|130|07/07/2022 
+TV_0012|Lap trinh Java|TS. Vo Thi Thu Ha|DHSP|82000|2021|210|21/10/2021 
+TV_0013|Kien truc may tinh|TS. Hoang Van Khoa|DHKHTN|58000|2023|170|02/02/2023 
+TV_0014|Tri thuc mo phong|TS. Le Thanh Tam|DHSP|67000|2020|155|14/04/2020 
+TV_0015|Toan roi rac|TS. Nguyen Hoai Phong|DHQG|30000|2021|90|25/12/2021 
+TV_0016|Giao tiep may tinh|TS. Pham Duc Manh|DHKHTN|92000|2022|190|12/09/2022 
+TV_0017|Nhap mon toan cao cap|TS. Ho Van Hung|DHSP|34000|2020|120|29/08/2020 
+TV_0018|Khoa hoc may tinh 2|TS. Pham Van Tan|DHKHTN|70000|2023|160|05/05/2023 
+TV_0019|Nhap mon Linux|TS. Tran Anh Dung|DHQG|56000|2022|110|18/01/2022 
+TV_0020|Lap trinh web|TS. Nguyen Thi Hanh|DHSP|81000|2020|145|09/10/2020 
+TV_0021|Nhap mon SQL|TS. Pham Thi Thanh |DHQG|58000|2021|115|23/06/2021 
+TV_0022|Thuat toan va cau truc du lieu|TS. Do Quang Hung|DHKHTN|89000|2023|185|17/03/2023 
+TV_0023|Phan mem nguon mo|TS. Tran Van Quyen|DHSP|72000|2020|140|05/12/2020 
+TV_0024|He thong thong tin quan ly|TS. Nguyen Thi Mai|DHQG|67000|2021|150|11/08/2021 
+TV_0025|Lap trinh di dong|TS. Le Hoang Phuc|DHSP|92000|2022|195|08/05/2022 
+TV_0026|Quang tri mang|TS. Hoang Van Thu|DHKHTN|76000|2020|155|24/09/2020 
+TV_0027|Phuong phap nghien cuu khoa hoc|TS. Vo Van Phu|DHSP|83000|2021|125|03/03/2021 
+TV_0028|Xay dung he thong phan tan|TS. Pham Van Binh|DHQG|70000|2023|200|10/04/2023 
+TV_0029|An ninh mang|TS. Nguyen Manh Quan|DHKHTN|78000|2022|170|20/07/2022 
+TV_0030|Kiem thu phan mem|TS. Tran Thi Bao|DHSP|91000|2021|145|26/10/2021 
+TV_0031|Tri tue nhan tao 2|TS. Le Thanh Tuan|DHKHTN|87000|2023|215|15/11/2023 
+TV_0032|Co so du lieu|TS. Nguyen Thi Thanh|DHSP|80000|2020|200|28/02/2020 
+TV_0033|Toan tin hoc|TS. Pham Hong Thinh |DHQG|65000|2021|175|09/06/2021 
+TV_0034|Nhap mon he dieu hanh|TS. Vo Ngoc Linh|DHKHTN|76000|2022|180|30/12/2022 
+TV_0035|Phuong phap lap trinh|TS. Doan Van Khoa|DHSP|58000|2023|140|07/04/2023
+TV_0036|Lap trinh cao cap|Tran Huu Quoc Thu|DHSP|50000|2024|50|21/01/2024
